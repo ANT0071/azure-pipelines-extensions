@@ -3,10 +3,10 @@
   "main": "download.js",
   "dependencies": {
     "@azure/msal-node": "^2.7.0",
-    "artifact-engine": "^1.5.0",
+    "artifact-engine": "^1.271.1",
     "azure-devops-node-api": "14.1.0",
-    "azure-pipelines-task-lib": "^4.13.0",
-    "azure-pipelines-tasks-artifacts-common": "2.230.0"
+    "azure-pipelines-task-lib": "^5.2.8",
+    "azure-pipelines-tasks-artifacts-common": "2.270.0"
   },
   "devDependencies": {
     "typescript": "^4.5"
